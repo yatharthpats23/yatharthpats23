@@ -1,67 +1,75 @@
- # Hi 👋, I'm Yatharth Pathak
+ <h1 align="center">Hi 👋, I'm Yatharth Pathak</h1>
 
-### Final-Year Electronics & Communication Engineering Student
+<h3 align="center">
+Final-Year Electronics & Communication Engineering Student
+</h3>
 
-🎯 Aspiring RTL Design & Embedded Systems Engineer
+<h3 align="center">
+Aspiring RTL Design • FPGA • Embedded Systems • VLSI Engineer
+</h3>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Final-Year ECE Student at Ajay Kumar Garg Engineering College
-- 💻 Passionate about RTL Design, FPGA and Embedded Systems
-- 🔬 Learning Verilog HDL, VLSI Design and FPGA Development
-- 📐 Experienced in PCB Design using KiCad
-- 🐍 Python Programmer
-- 🚀 Looking for Internship Opportunities in RTL Design, FPGA, Embedded Systems and VLSI
+🎓 Final-Year B.Tech (ECE) Student at Ajay Kumar Garg Engineering College
+
+💻 Passionate about RTL Design, FPGA, Embedded Systems and VLSI.
+
+🌱 Currently learning
+- Verilog HDL
+- FPGA using Xilinx Vivado
+- RTL Design
+- Embedded C
+- PCB Design (KiCad)
+
+🎯 Looking for Internship opportunities in:
+- RTL Design
+- FPGA
+- Embedded Systems
+- VLSI
 
 ---
 
-## 🛠️ Skills
+## 🛠 Skills
 
 - Verilog HDL
 - FPGA
-- Digital Electronics
+- Xilinx Vivado
 - RTL Design
-- VLSI Basics
+- Digital Electronics
 - Embedded Systems
-- KiCad PCB Design
+- KiCad
 - Python
-- C Programming
 - Git & GitHub
 
 ---
 
-## 📂 Featured Projects
+## 🚀 Featured Projects
 
-- Verilog HDL Projects
-- FPGA Projects
-- Digital Stopwatch
-- Traffic Light Controller
-- Seven Segment Display Driver
-- UART Transmitter
-- PCB Design Projects
-- AI-based Cat vs Dog Classifier
+⭐ Vivado RTL Designs
 
----
+⭐ Traffic Light Controller
 
-## 🌱 Currently Learning
+⭐ UART Transmitter
 
-- FPGA Design using Vivado
-- Advanced Verilog
-- RTL Design
-- Digital VLSI
-- Embedded C
+⭐ Digital Stopwatch
+
+⭐ Seven Segment Display Driver
+
+⭐ IR Sensor PCB Design
+
+⭐ Cats vs Dogs Image Recognition using CNN
 
 ---
 
 ## 📫 Connect with Me
 
-LinkedIn:
-https://www.linkedin.com/in/yatharth-pathak-950626362
+📧 Email:
+**yatharthpathak6@gmail.com**
 
-GitHub:
-https://github.com/yatharthpats23
+💼 LinkedIn:
+**www.linkedin.com/in/yatharth-pathak-950626362**
 
-Email:
-yatharthpathak6@gmail.com
+🐙 GitHub:
+**github.com/yatharthpats23**
